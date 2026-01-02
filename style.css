@@ -1,0 +1,89 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0px;
+}
+
+.bg-container {
+    background-color: white;
+    padding: 25px;
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    flex-grow: 1;
+
+
+}
+
+.heading {
+    color: #002159;
+    font-family: "Roboto";
+    font-size: 30px;
+}
+
+.name {
+    font-size: 20px;
+    font-family: "Roboto";
+    color: #002159;
+}
+
+.image {
+    height: 80px;
+    width: 80px;
+    border-radius: 15px;
+    margin-left: 20px;
+}
+
+.sub-container {
+    display: flex;
+
+
+}
+
+.mini-sub {
+    padding-top: 30px;
+}
+
+
+.sidebar {
+    width: 150px;
+    padding: 20px;
+    background-color: #002159;
+    font-family: "Roboto";
+    font-size: 20px;
+    flex-shrink: 0;
+    color: white;
+}
+
+.page-body {
+    flex-grow: 1;
+    overflow-y: auto;
+    display: flex;
+
+
+}
+
+.heading1 {
+    font-size: 20px;
+}
+
+.para {
+    color: white;
+    font-size: 13px;
+    font-family: "Roboto";
+    margin-left: 15px;
+
+}
+
+.mini {
+    display: flex;
+}
+
+.icon {
+    margin-top: 10px;
+}
